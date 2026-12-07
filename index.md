@@ -34,7 +34,7 @@ University of Colorado Boulder, 2026
 
 #### [Repeated Fire Increases Soil Pyrogenic Carbon in Alaskan Tundra](https://doi.org/10.1002/ppp.70067) 
 
-#### [Drivers of Global Tree Loss](https://doi.org/10.1126/science.adz9042)
+#### [Quantifying the Extent and Drivers of Global Tree Loss Using Remote Sensing](https://doi.org/10.1126/science.adz9042)
 
 #### [Predicting Snow Depth Using Machine Learning](https://doi.org/10.5194/tc-19-393-2025)
 
