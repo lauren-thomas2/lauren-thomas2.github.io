@@ -44,7 +44,7 @@ University of Colorado Boulder, 2026
 
 ---
 
-### GEOG5463 Portfolio
+### GEOG5463 Earth Analytics Data Science Portfolio
 
 ##### [Interactive Map: Research on the Rum River, MN](https://lauren-thomas2.github.io/interactive_map/)
 
