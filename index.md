@@ -46,10 +46,10 @@ University of Colorado Boulder, 2026
 
 ### GEOG5463 Portfolio
 
-#### [Interactive Map: Research on the Rum River, MN](https://lauren-thomas2.github.io/interactive_map/)
+##### [Interactive Map: Research on the Rum River, MN](https://lauren-thomas2.github.io/interactive_map/)
 
-#### [Climate Change: Temperature Trends in SE Arizona](portfolio/climate-change)
+##### [Climate Change: Temperature Trends in SE Arizona](portfolio/climate-change)
 
-#### [Arctic Tern Migration](portfolio/migration)
+##### [Arctic Tern Migration](portfolio/migration)
 
-#### [Trends in Vegetation & Climate along the Sagavanirktok River](portfolio/final-project)
+##### [Trends in Vegetation & Climate along the Sagavanirktok River](portfolio/final-project)
